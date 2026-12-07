@@ -1,0 +1,14 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.local
+.env.*.local
+.DS_Store
+
+reports/*.log
+reports/*.html
+screenshots/*.png
